@@ -53,8 +53,6 @@ My background combines end-to-end application development with hands-on experien
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=7sak&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
-</br></br>
-</br></br>
 
 ---
 
