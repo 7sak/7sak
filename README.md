@@ -56,6 +56,8 @@ My background combines end-to-end application development with hands-on experien
 </br></br>
 </br></br>
 
+---
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
