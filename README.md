@@ -33,7 +33,7 @@ My background combines end-to-end application development with hands-on experien
 ---
 ### 📌 Working On
 
-- 🔭 **Currently building:** A cross-platform **Inventory & Financial Management (Mini POS)** mobile app using **Flutter** and **Supabase (PostgreSQL + Auth)** with role-based access control.
+- 🔭 **Currently building:** A mobile application for **inventory management, sales, and financial control**, developed using **Flutter** and **Supabase (PostgreSQL + Auth)** and integrated with role-based access control.
 - 🛠️ **Workflow:** Git feature-branching, SSH authentication, compile-time environment protection (`--dart-define`), and clean architecture.
 - ⚡ **Daily driver:** Arch-based Linux environment tuned for zero-friction mobile and web development.
 
