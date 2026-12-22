@@ -1,14 +1,14 @@
 <div align="center">
 
 <img 
-	src= "./assets/gif.gif" alt="profile" width="100%" />
+	src= "./assets/banner.gif" alt="profile" height="290px" width="700px" />
 
-<h1><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rubén Vivas</h1>
+<h1><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="38px">   I'm Rubén Vivas</h1>
 
   <!-- Subtítulo animado tipo terminal -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7b9cff&center=true&vCenter=true&width=600&lines=Building+cross-platform+apps+with+Flutter+%26+Dart;Designing+relational+architectures+with+PostgreSQL;Linux+enthusiast+%26+problem+solver" alt="Typing SVG" />
-  </a>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=517DFF&center=true&random=true&width=1000&lines=Building+cross-platform+apps+with+Flutter+%26+Dart;Designing+relational+architectures+with+PostgreSQL;Linux+enthusiast+%26+problem+solver" alt="Typing SVG" /></a>
+
   <br>
   <!-- Enlaces de contacto (Badges) -->
     <a href="https://www.linkedin.com/in/rubenvivasdev" target="_blank">
