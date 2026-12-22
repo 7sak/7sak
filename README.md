@@ -1,7 +1,7 @@
 <div align="center">
 
 <img 
-	src= "./assets/banner.gif" alt="profile" height="290px" width="970px" />
+	src= "./assets/banner.gif" alt="profile" height="300px" width="970px" />
 
 <h1><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="38px">   I'm Rubén Vivas</h1>
 
